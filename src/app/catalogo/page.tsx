@@ -1,8 +1,7 @@
 ﻿import type { Metadata } from "next";
-import CatalogSection from "../../components/CatalogSection";
-import PageHero from "../../components/PageHero";
-import { products } from "../../data/products";
-import { BRAND } from "../../data/brand";
+import { CatalogSection, PageHero } from "@/components";
+import { products } from "@/data/products";
+import { BRAND } from "@/data/brand";
 
 export const metadata: Metadata = {
   title: "Catálogo",
@@ -64,3 +63,5 @@ export default function CatalogPage() {
     </main>
   );
 }
+
+

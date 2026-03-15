@@ -1,7 +1,10 @@
-﻿import Container from "./layout/Container";
-import Section from "./ui/Section";
-import SectionHeading from "./ui/SectionHeading";
-import InfoCard, { type InfoCardProps } from "./InfoCard";
+﻿import {
+  Container,
+  InfoCard,
+  type InfoCardProps,
+  Section,
+  SectionHeading,
+} from "@/components";
 
 const benefits = [
   {
@@ -37,3 +40,5 @@ export default function Benefits() {
     </Section>
   );
 }
+
+

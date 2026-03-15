@@ -1,6 +1,4 @@
-﻿import Container from "./layout/Container";
-import Section from "./ui/Section";
-import SectionHeading from "./ui/SectionHeading";
+﻿import { Container, Section, SectionHeading } from "@/components";
 
 type Testimonial = {
   quote: string;
@@ -54,3 +52,5 @@ export default function Testimonials() {
     </Section>
   );
 }
+
+

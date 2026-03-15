@@ -1,9 +1,8 @@
 ﻿import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import SiteHeader from "../components/SiteHeader";
-import Footer from "../components/Footer";
-import { BRAND } from "../data/brand";
+import { SiteFooter, SiteHeader } from "@/components";
+import { BRAND } from "@/data/brand";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -76,7 +75,7 @@ export default function RootLayout({
         <div className="min-h-screen bg-white text-zinc-900">
           <SiteHeader />
           {children}
-          <Footer />
+          <SiteFooter />
         </div>
         <script
           type="application/ld+json"
@@ -88,3 +87,5 @@ export default function RootLayout({
     </html>
   );
 }
+
+

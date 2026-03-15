@@ -1,8 +1,11 @@
 ﻿import type { Metadata } from "next";
-import InfoCard, { type InfoCardProps } from "../../components/InfoCard";
-import PageHero from "../../components/PageHero";
-import Container from "../../components/layout/Container";
-import Section from "../../components/ui/Section";
+import {
+  Container,
+  InfoCard,
+  type InfoCardProps,
+  PageHero,
+  Section,
+} from "@/components";
 
 export const metadata: Metadata = {
   title: "Nosotros",
@@ -49,3 +52,5 @@ export default function AboutPage() {
     </main>
   );
 }
+
+

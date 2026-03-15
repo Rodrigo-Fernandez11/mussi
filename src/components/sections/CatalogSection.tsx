@@ -1,8 +1,7 @@
-﻿import Container from "./layout/Container";
-import Section from "./ui/Section";
-import SectionHeading from "./ui/SectionHeading";
-import ProductCard from "./ProductCard";
-import type { Product } from "../data/products";
+﻿import { Container } from "../layout";
+import { Section, SectionHeading } from "../ui";
+import { ProductCard } from "../cards";
+import type { Product } from "@/data/products";
 
 type CatalogSectionProps = {
   id?: string;
@@ -30,3 +29,5 @@ export default function CatalogSection({
     </Section>
   );
 }
+
+

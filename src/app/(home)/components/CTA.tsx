@@ -1,7 +1,5 @@
-﻿import Container from "./layout/Container";
-import Section from "./ui/Section";
-import ButtonLink from "./ui/ButtonLink";
-import { WHATSAPP_TEMPLATE_URL } from "../lib/whatsapp";
+﻿import { ButtonLink, Container, Section } from "@/components";
+import { WHATSAPP_TEMPLATE_URL } from "@/lib/whatsapp";
 
 export default function CTA() {
   return (
@@ -26,3 +24,5 @@ export default function CTA() {
     </Section>
   );
 }
+
+

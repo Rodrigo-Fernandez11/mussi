@@ -1,7 +1,5 @@
 ﻿import Image from "next/image";
-import Container from "./layout/Container";
-import Section from "./ui/Section";
-import ButtonLink from "./ui/ButtonLink";
+import { ButtonLink, Container, Section } from "@/components";
 
 const heroHighlights = [
   "Líneas ALMA y Tupperware",
@@ -63,3 +61,5 @@ export default function Hero() {
     </Section>
   );
 }
+
+

@@ -10,3 +10,5 @@ export const WHATSAPP_CATALOG_URL = buildWhatsAppUrl(
 export const WHATSAPP_TEMPLATE_URL = buildWhatsAppUrl(
   "Hola quiero consultar por [NOMBRE_DEL_PRODUCTO]"
 );
+
+
